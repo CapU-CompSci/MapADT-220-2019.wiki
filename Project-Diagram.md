@@ -1,0 +1,1 @@
+Here is a neat picture of whats going to be included in the project and how files will communicate with each other
